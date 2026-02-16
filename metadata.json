@@ -1,0 +1,5 @@
+{
+  "name": "MirixAI Coder",
+  "description": "An intelligent AI coding environment that automatically generates, organizes, and corrects code projects with a simulated terminal and file system.",
+  "requestFramePermissions": []
+}
